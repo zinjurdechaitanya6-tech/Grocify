@@ -1,0 +1,25 @@
+{
+  "name": "grocify",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/web",
+    "apps/api"
+  ],
+  "scripts": {
+    "start": "node server.js",
+    "dev:demo": "node server.js",
+    "dev:web": "npm --workspace=apps/web run dev",
+    "dev:api": "npm --workspace=apps/api run start:dev",
+    "build:web": "npm --workspace=apps/web run build",
+    "build:api": "npm --workspace=apps/api run build",
+    "test:api": "npm --workspace=apps/api run test",
+    "qa:browser": "node scripts/browser-qa.mjs",
+    "qa:proxy": "node scripts/trust-proxy-check.mjs",
+    "qa:proxy:2": "node scripts/trust-proxy-2-check.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}

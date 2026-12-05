@@ -1,0 +1,7 @@
+node_modules
+.git
+apps/api/dist
+apps/web/.next
+apps/ingest/.venv
+apps/ingest/__pycache__
+**/*.log

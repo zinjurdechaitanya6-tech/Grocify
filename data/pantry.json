@@ -1,0 +1,157 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "name": "Whole milk",
+      "category": "Dairy",
+      "quantity": 1,
+      "unit": "carton",
+      "threshold": 2,
+      "expiry": "2026-12-08",
+      "emoji": "🥛",
+      "updatedAt": 1796382496559
+    },
+    {
+      "id": "2",
+      "name": "Avocados",
+      "category": "Produce",
+      "quantity": 3,
+      "unit": "pieces",
+      "threshold": 2,
+      "expiry": "2026-12-06",
+      "emoji": "🥑",
+      "updatedAt": 1796382496559
+    },
+    {
+      "id": "3",
+      "name": "Sourdough bread",
+      "category": "Bakery",
+      "quantity": 1,
+      "unit": "loaf",
+      "threshold": 1,
+      "expiry": "2026-12-07",
+      "emoji": "🍞",
+      "updatedAt": 1796382496559
+    },
+    {
+      "id": "4",
+      "name": "Free-range eggs",
+      "category": "Dairy",
+      "quantity": 6,
+      "unit": "pieces",
+      "threshold": 4,
+      "expiry": "2026-12-18",
+      "emoji": "🥚",
+      "updatedAt": 1796382496559
+    },
+    {
+      "id": "5",
+      "name": "Baby spinach",
+      "category": "Produce",
+      "quantity": 1,
+      "unit": "bag",
+      "threshold": 1,
+      "expiry": "2026-12-05",
+      "emoji": "🥬",
+      "updatedAt": 1796382496559
+    },
+    {
+      "id": "6",
+      "name": "Cherry tomatoes",
+      "category": "Produce",
+      "quantity": 2,
+      "unit": "pints",
+      "threshold": 1,
+      "expiry": "2026-12-11",
+      "emoji": "🍅",
+      "updatedAt": 1796382496559
+    },
+    {
+      "id": "7",
+      "name": "Pasta",
+      "category": "Pantry",
+      "quantity": 3,
+      "unit": "packs",
+      "threshold": 1,
+      "expiry": "2027-06-01",
+      "emoji": "🍝",
+      "updatedAt": 1796382496559
+    },
+    {
+      "id": "8",
+      "name": "Olive oil",
+      "category": "Pantry",
+      "quantity": 1,
+      "unit": "bottle",
+      "threshold": 1,
+      "expiry": "2027-08-01",
+      "emoji": "🫒",
+      "updatedAt": 1796382496559
+    },
+    {
+      "id": "9",
+      "name": "Rolled oats",
+      "category": "Pantry",
+      "quantity": 1,
+      "unit": "bag",
+      "threshold": 1,
+      "expiry": "2027-03-12",
+      "emoji": "🌾",
+      "updatedAt": 1796382496559
+    },
+    {
+      "id": "10",
+      "name": "Parmesan",
+      "category": "Dairy",
+      "quantity": 0.5,
+      "unit": "block",
+      "threshold": 1,
+      "expiry": "2026-12-15",
+      "emoji": "🧀",
+      "updatedAt": 1796382496559
+    }
+  ],
+  "list": [
+    {
+      "id": "l1",
+      "name": "Bananas",
+      "quantity": "6",
+      "checked": false,
+      "addedBy": "You"
+    },
+    {
+      "id": "l2",
+      "name": "Oat milk",
+      "quantity": "2 cartons",
+      "checked": false,
+      "addedBy": "Maya"
+    },
+    {
+      "id": "l3",
+      "name": "Dish soap",
+      "quantity": "1",
+      "checked": true,
+      "addedBy": "You"
+    }
+  ],
+  "activity": [
+    {
+      "id": "a1",
+      "text": "Maya added Oat milk to the list",
+      "time": 1796378896559,
+      "icon": "🛒"
+    },
+    {
+      "id": "a2",
+      "text": "You used 1 avocado",
+      "time": 1796375296559,
+      "icon": "🥑"
+    },
+    {
+      "id": "a3",
+      "text": "Restock reminder for Whole milk",
+      "time": 1796296096559,
+      "icon": "🔔"
+    }
+  ]
+}
