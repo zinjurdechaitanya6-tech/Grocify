@@ -30,22 +30,23 @@ Managing household groceries across multiple people often leads to duplicate pur
 
 ## Screenshots
 
-Add screenshots to the `images/` directory using the filenames below to display them directly in this README:
+### Expiry Alerts and Dashboard Overview
+![Expiry Alerts and Dashboard Overview](images/expiry-alert.png)
 
-### Home Dashboard and Daily Digest
-![Home Dashboard and Daily Digest](images/dashboard.png)
+### Shared Grocery List
+![Shared Grocery List](images/grocery-list.png)
 
-### Pantry Inventory and Expiry Heat Badges
-![Pantry Inventory and Expiry Heat](images/pantry-expiry.png)
+### Grocery List with Store Aisle Grouping
+![Grocery List with Store Aisle Grouping](images/grocery-list-aisles.png)
 
-### Shared Grocery List with Aisle Grouping
-![Grocery List Aisle Grouping](images/grocery-list.png)
+### Recipe Matching and Missing Ingredients
+![Recipe Matching and Missing Ingredients](images/recipe-matching.png)
 
-### Receipt Import and Price History Trends
-![Receipt Import and Price History](images/receipt-import.png)
+### Barcode Scan Capture
+![Barcode Scan Capture](images/barcode-scan.png)
 
-### Mobile PWA Navigation
-![Mobile PWA View](images/mobile-view.png)
+### Receipt Import and Line Review
+![Receipt Import and Line Review](images/receipt-import.png)
 
 ## Architecture and Tech Stack
 
